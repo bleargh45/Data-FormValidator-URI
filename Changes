@@ -1,6 +1,8 @@
 Revision history for Data::FormValidator::URI
 
 {{$NEXT}}
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.03      2021-01-17 15:37:10-08:00 America/Vancouver
     - switch to Dist::Zilla for release management
